@@ -1,0 +1,103 @@
+Provinsi,Year,Reading Frequency per week,Number of Readings per Quarter,Daily Reading Duration (in minutes),Internet Access Frequency per Week,Daily Internet Duration (in minutes),Tingkat Kegemaran Membaca (Reading Interest),Category
+Aceh,2021,55,45,103,5.0,839.0,6413,High
+Aceh,2022,5,55,943,55.0,1234.0,6585,High
+Aceh,2023,5,55,95,55.0,104.0,6664,Moderate
+Bali,2021,55,45,82,55.0,1002.0,5980,Moderate
+Bali,2022,5,55,98,55.0,1169.0,6559,High
+Bali,2023,5,55,100,55.0,117.0,6739,Moderate
+Bangka Belitung Islands,2021,45,45,1016,55.0,1043.0,6181,High
+Bangka Belitung Islands,2022,5,55,856,55.0,986.0,6308,High
+Bangka Belitung Islands,2023,5,6,93,55.0,109.0,6617,Moderate
+Banten,2021,5,45,1002,55.0,110.0,6178,High
+Banten,2022,5,55,974,55.0,1112.0,6570,High
+Banten,2023,55,55,93,5.0,114.0,6623,Moderate
+Bengkulu,2021,45,45,982,55.0,123.0,6214,High
+Bengkulu,2022,5,55,926,55.0,1168.0,6416,High
+Bengkulu,2023,45,5,106,5.0,128.0,6454,Moderate
+Central Java,2021,55,45,1242,55.0,1269.0,6830,High
+Central Java,2022,55,55,1248,7.0,1229.0,7096,High
+Central Java,2023,55,6,110,55.0,129.0,7131,Moderate
+Central Kalimantan,2021,45,4,1133,5.0,1127.0,6038,Moderate
+Central Kalimantan,2022,5,55,966,5.0,1028.0,6382,High
+Central Kalimantan,2023,5,55,91,55.0,110.0,6595,Moderate
+Central Sulawesi,2021,45,4,85,45.0,969.0,5633,Moderate
+Central Sulawesi,2022,4,45,876,5.0,1118.0,5686,Moderate
+Central Sulawesi,2023,45,55,89,55.0,105.0,6128,Moderate
+East Java,2021,55,45,102,55.0,1126.0,6420,High
+East Java,2022,55,55,1061,7.0,1235.0,6854,High
+East Java,2023,5,55,115,6.0,128.0,6978,Moderate
+East Kalimantan,2021,55,45,918,55.0,1129.0,6485,High
+East Kalimantan,2022,55,55,942,7.0,1174.0,6684,High
+East Kalimantan,2023,5,55,109,6.0,123.0,6846,Moderate
+East Nusa Tenggara,2021,5,45,958,55.0,1143.0,6300,High
+East Nusa Tenggara,2022,5,55,90,55.0,1264.0,6484,High
+East Nusa Tenggara,2023,55,5,111,55.0,120.0,6781,Moderate
+Gorontalo,2021,45,35,962,5.0,1128.0,5658,Moderate
+Gorontalo,2022,4,45,1014,45.0,1167.0,5872,Moderate
+Gorontalo,2023,5,45,121,55.0,131.0,6459,Moderate
+Indonesia,2022,5,5,98,55.0,117.0,6390,High
+Indonesia,2023,5,55,107,55.0,117.0,6677,Moderate
+Jakarta,2021,45,45,1016,55.0,1077.0,6225,High
+Jakarta,2022,55,55,1124,55.0,1142.0,6871,High
+Jakarta,2023,55,5,126,55.0,124.0,6994,Moderate
+Jambi,2021,45,4,886,5.0,978.0,5752,Moderate
+Jambi,2022,5,5,983,5.0,1149.0,6375,High
+Jambi,2023,5,55,112,55.0,130.0,6810,Moderate
+Lampung,2021,5,45,868,55.0,1012.0,6244,High
+Lampung,2022,5,55,961,55.0,1066.0,6419,High
+Lampung,2023,5,55,94,55.0,107.0,6638,Moderate
+Maluku,2021,45,35,818,45.0,995.0,5364,Moderate
+Maluku,2022,4,5,834,5.0,1206.0,5688,Moderate
+Maluku,2023,45,5,97,55.0,124.0,6288,Moderate
+North Kalimantan,2021,45,35,955,45.0,1114.0,5612,Moderate
+North Kalimantan,2022,45,5,884,55.0,1142.0,6070,High
+North Kalimantan,2023,55,55,113,55.0,113.0,6931,Moderate
+North Maluku,2021,45,4,1026,45.0,1091.0,6001,Moderate
+North Maluku,2022,45,45,1124,55.0,1408.0,6232,High
+North Maluku,2023,5,5,60,55.0,133.0,6590,Moderate
+North Sulawesi,2021,35,35,848,45.0,1053.0,5257,Moderate
+North Sulawesi,2022,4,45,877,5.0,1189.0,5558,Moderate
+North Sulawesi,2023,5,5,104,55.0,124.0,6441,Moderate
+North Sumatra,2021,45,4,941,55.0,106.0,5726,Moderate
+North Sumatra,2022,5,5,1002,55.0,1137.0,6470,High
+North Sumatra,2023,5,55,105,55.0,110.0,6701,Moderate
+Papua,2022,4,45,915,5.0,1302.0,5593,Moderate
+Papua,2023,45,5,99,4.0,83.0,6058,Moderate
+Riau,2021,5,4,906,55.0,1153.0,5977,Moderate
+Riau,2022,5,55,958,55.0,1142.0,6423,High
+Riau,2023,5,55,100,55.0,115.0,6669,Moderate
+Riau Islands,2021,45,45,975,55.0,1137.0,6183,High
+Riau Islands,2022,45,5,94,55.0,1298.0,6202,High
+Riau Islands,2023,5,5,112,5.0,104.0,6580,Moderate
+South East Sulawesi,2021,45,35,852,55.0,1225.0,5763,Moderate
+South East Sulawesi,2022,5,55,966,55.0,1212.0,6523,High
+South East Sulawesi,2023,55,55,101,6.0,116.0,6802,Moderate
+South Kalimantan,2021,5,45,926,55.0,1043.0,6085,Moderate
+South Kalimantan,2022,45,55,1059,5.0,1052.0,6495,High
+South Kalimantan,2023,5,55,103,55.0,110.0,6714,Moderate
+South Sulawesi,2021,5,45,1067,55.0,1135.0,6310,High
+South Sulawesi,2022,5,55,983,7.0,1179.0,6762,High
+South Sulawesi,2023,5,55,125,5.0,116.0,6820,Moderate
+South Sumatra,2021,45,4,842,45.0,1002.0,5551,Moderate
+South Sumatra,2022,45,5,92,5.0,1095.0,6152,High
+South Sumatra,2023,5,5,105,55.0,103.0,6415,Moderate
+West Java,2021,55,45,1087,55.0,1172.0,6534,High
+West Java,2022,55,55,1154,7.0,1194.0,7010,High
+West Java,2023,55,55,119,55.0,135.0,7047,Moderate
+West Kalimantan,2021,45,35,968,45.0,1051.0,5746,Moderate
+West Kalimantan,2022,5,55,918,55.0,1073.0,6410,High
+West Kalimantan,2023,5,55,107,5.0,112.0,6519,Moderate
+West Nusa Tenggara,2021,45,35,811,55.0,1077.0,5641,Moderate
+West Nusa Tenggara,2022,45,5,888,55.0,1274.0,6097,High
+West Nusa Tenggara,2023,5,55,100,55.0,105.0,6558,Moderate
+West Papua,2021,4,35,848,35.0,793.0,5144,Moderate
+West Papua,2022,4,45,868,5.0,1068.0,5481,Moderate
+West Papua,2023,45,45,110,5.0,124.0,6280,Moderate
+West Sulawesi,2022,45,5,864,55.0,1128.0,5914,Moderate
+West Sulawesi,2023,5,45,117,45.0,94.0,6486,Moderate
+West Sumatra,2021,5,45,88,55.0,1041.0,6115,High
+West Sumatra,2022,5,55,104,55.0,1178.0,6687,High
+West Sumatra,2023,55,55,104,6.0,128.0,6846,Moderate
+Yogyakarta,2021,6,55,1066,7.0,1161.0,7055,High
+Yogyakarta,2022,55,7,1111,7.0,1259.0,7229,High
+Yogyakarta,2023,55,55,129,6.0,138.0,7327,Moderate
